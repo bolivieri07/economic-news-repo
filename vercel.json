@@ -1,0 +1,12 @@
+{
+  "crons": [
+    {
+      "path": "/api/jobs/scrape-news",
+      "schedule": "0 * * * *"
+    },
+    {
+      "path": "/api/jobs/rank-news",
+      "schedule": "15 * * * *"
+    }
+  ]
+}
